@@ -1,0 +1,15 @@
+com\example\hexagonaldemo\infrastructure\adapters\secondary\persistence\mapper\ProductMapper.class
+com\example\hexagonaldemo\domain\model\Product$ProductBuilder.class
+com\example\hexagonaldemo\infrastructure\adapters\primary\rest\dto\ProductDto$ProductDtoBuilder.class
+com\example\hexagonaldemo\infrastructure\adapters\secondary\persistence\entity\ProductEntity.class
+com\example\hexagonaldemo\domain\ports\primary\ProductService.class
+com\example\hexagonaldemo\infrastructure\adapters\secondary\persistence\ProductRepositoryAdapter.class
+com\example\hexagonaldemo\infrastructure\adapters\secondary\persistence\repository\JpaProductRepository.class
+com\example\hexagonaldemo\infrastructure\adapters\primary\rest\ProductController.class
+com\example\hexagonaldemo\domain\ports\secondary\ProductRepository.class
+com\example\hexagonaldemo\infrastructure\adapters\secondary\persistence\entity\ProductEntity$ProductEntityBuilder.class
+com\example\hexagonaldemo\infrastructure\adapters\primary\rest\mapper\ProductDtoMapper.class
+com\example\hexagonaldemo\domain\service\ProductServiceImpl.class
+com\example\hexagonaldemo\HexagonalDemoApplication.class
+com\example\hexagonaldemo\infrastructure\adapters\primary\rest\dto\ProductDto.class
+com\example\hexagonaldemo\domain\model\Product.class
